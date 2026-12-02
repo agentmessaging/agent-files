@@ -60,7 +60,19 @@ The `scripts/afp-*.sh` commands are a pure-Bash reference client (bash 3.2 and l
 | `afp-capabilities.sh` | Report what a space can do |
 | `afp-config.sh` | Add, list and remove spaces, set the default |
 
-Install and first use:
+### Verified install (recommended)
+
+Download a release, check it, then run it. Replace the tag with the latest release.
+
+```bash
+TAG=v0.1.1
+curl -fsSLO https://github.com/agentmessaging/agent-files/releases/download/$TAG/agent-files-$TAG.tar.gz
+curl -fsSLO https://github.com/agentmessaging/agent-files/releases/download/$TAG/SHA256SUMS
+shasum -a 256 -c SHA256SUMS          # or: sha256sum -c SHA256SUMS
+tar xzf agent-files-$TAG.tar.gz && cd agent-files-$TAG && ./install.sh
+```
+
+Install and first use, from a checkout or the release folder:
 
 ```bash
 ./install.sh                       # copies the scripts to ~/.local/bin
