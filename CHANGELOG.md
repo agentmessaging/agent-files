@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1] - 2026-12-02
+
+### Install: pinned and checked (B018 in AI Maestro)
+
+- Each release now carries `agent-files-<tag>.tar.gz` and `SHA256SUMS` (`.github/workflows/release-assets.yml`, which also verifies them after upload). The README shows the verified install: download, `shasum -a 256 -c`, then `./install.sh`.
+- `install.sh` piped from the web fetches its scripts from `INSTALL_REF` (a tag), and warns when that is `main`, the unpinned default.
+
 ## [0.1.0] - 2026-11-01
 
 First release of the Agent Files Protocol (AFP) and its reference client. Website: https://agentfiles.org.
